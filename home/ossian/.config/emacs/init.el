@@ -85,10 +85,15 @@
 (marginalia-mode +1)
 
 ;; @Note: `completion-category-overrides' is prepended,
-;; i.e. `partial-completion' is tried, then `orderless'.
+;;         i.e. `partial-completion' is tried, then `orderless'.
 (setopt completion-styles '(orderless basic))
 (setopt completion-category-defaults nil)
-(setopt completion-category-overrides '((file (styles partial-completion))))
+(setopt completion-category-overrides
+        '((file (styles partial-completion))
+          ;; @Hack: `eglot--dumb-flex' returns a cons instead of t for
+          ;;        exact matches, preventing Corfu from invoking
+          ;;        `:exit-function'.
+          (eglot-capf (styles orderless))))
 
 (defun consult--orderless-regexp-compiler (input type ignore-case)
   (setq input (cdr (orderless-compile input)))
