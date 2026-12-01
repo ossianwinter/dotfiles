@@ -74,6 +74,9 @@
   (set-face-attribute 'fringe nil
                       :background 'unspecified)
 
+  (set-face-attribute 'line-number nil
+                      :background 'unspecified)
+
   (set-face-attribute 'default nil
                       :family "Fira Code"
                       :height 160))
