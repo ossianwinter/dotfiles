@@ -138,6 +138,11 @@
 (keymap-set search-map "f" #'consult-fd)
 (keymap-set search-map "g" #'consult-ripgrep)
 
+(define-prefix-command 'ossian/refactor-map)
+(keymap-set ossian/refactor-map "a" #'refactor)
+(keymap-set ossian/refactor-map "r" #'refactor-rename)
+(keymap-set prog-mode-map "C-c r" ossian/refactor-map)
+
 ;;;; Epilogue:
 
 ;; `envrc-mode' should be initialized in each buffer _before_ other
