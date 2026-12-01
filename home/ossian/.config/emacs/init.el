@@ -133,6 +133,7 @@
 
 (keymap-set goto-map "g" #'consult-goto-line)
 (keymap-set goto-map "M-g" #'consult-goto-line)
+(keymap-set search-map "l" #'consult-line)
 
 (keymap-set search-map "f" #'consult-fd)
 (keymap-set search-map "g" #'consult-ripgrep)
