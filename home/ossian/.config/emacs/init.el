@@ -114,6 +114,16 @@
 
 (add-hook 'eldoc-mode-hook #'eldoc-box-hover-at-point-mode)
 
+;;;; Programming:
+
+(setopt treesit-language-source-alist
+        '((rust "https://github.com/tree-sitter/tree-sitter-rust"
+                :commit "18b0515fca567f5a10aee9978c6d2640e878671a")))
+
+(dolist (language (mapcar #'car treesit-language-source-alist))
+  (unless (treesit-language-available-p language)
+    (treesit-install-language-grammar language)))
+
 ;;;; Key bindings:
 
 (repeat-mode +1)
