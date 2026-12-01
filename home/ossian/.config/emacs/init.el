@@ -70,6 +70,10 @@
 (when (display-graphic-p)
   (blink-cursor-mode -1)
 
+  (fringe-mode '(8 . 0))
+  (set-face-attribute 'fringe nil
+                      :background 'unspecified)
+
   (set-face-attribute 'default nil
                       :family "Fira Code"
                       :height 160))
