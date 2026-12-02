@@ -2,6 +2,8 @@
 
 # path                                                            owner  group  mode
 etc                                                               root   root   drwxr-xr-x
+etc/modprobe.d                                                    root   root   drwxr-xr-x
+etc/modprobe.d/99-amdgpu-hdmi-frl.conf                            root   root   -rw-r--r--
 etc/systemd                                                       root   root   drwxr-xr-x
 etc/systemd/network                                               root   root   drwxr-xr-x
 etc/systemd/network/10-enp38s0.network                            root   root   -rw-r--r--
