@@ -18,7 +18,7 @@ for line in (repo / "Manifest").read_text().splitlines():
 
   path, owner, group, mode = line.split()
 
-  src = repo   / path
+  src = repo / "rootfs" / path
   dst = target / path
 
   permissions = 0
