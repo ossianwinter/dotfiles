@@ -4,3 +4,5 @@ export EDITOR=emacsclient
 export VISUAL=emacsclient
 export XDG_CURRENT_DESKTOP=i3
 export XDG_SESSION_TYPE=x11
+
+xrandr --output DisplayPort-1 --mode 3840x2160 --rate 240
