@@ -14,8 +14,6 @@ home/ossian/.config                                               ossian ossian 
 home/ossian/.config/emacs                                         ossian ossian drwxrwxr-x
 home/ossian/.config/emacs/early-init.el                           ossian ossian -rw-rw-r--
 home/ossian/.config/emacs/init.el                                 ossian ossian -rw-rw-r--
-home/ossian/.config/i3                                            ossian ossian drwxrwxr-x
-home/ossian/.config/i3/config                                     ossian ossian -rw-rw-r--
 home/ossian/.config/wireplumber                                   ossian ossian drwxrwxr-x
 home/ossian/.config/wireplumber/wireplumber.conf.d                ossian ossian drwxrwxr-x
 home/ossian/.config/wireplumber/wireplumber.conf.d/99-master.conf ossian ossian -rw-rw-r--
