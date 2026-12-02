@@ -6,9 +6,6 @@ etc/systemd                                                       root   root   
 etc/systemd/network                                               root   root   drwxr-xr-x
 etc/systemd/network/10-lo.network                                 root   root   -rw-rw-r--
 etc/systemd/network/20-dhcp.network                               root   root   -rw-rw-r--
-etc/systemd/system                                                root   root   drwxr-xr-x
-etc/systemd/system/getty@tty1.service.d                           root   root   drwxr-xr-x
-etc/systemd/system/getty@tty1.service.d/90-autologin.conf         root   root   -rw-rw-r--
 
 home                                                              root   root   drwxr-xr-x
 home/ossian                                                       ossian ossian drwx------
