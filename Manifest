@@ -33,4 +33,5 @@ home/ossian/.config/wireplumber/wireplumber.conf.d                ossian ossian 
 home/ossian/.config/wireplumber/wireplumber.conf.d/99-master.conf ossian ossian -rw-rw-r--
 home/ossian/.gitconfig                                            ossian ossian -rw-rw-r--
 home/ossian/.profile                                              ossian ossian -rw-rw-r--
+home/ossian/.Xresources                                           ossian ossian -rw-rw-r--
 home/ossian/.xsessionrc                                           ossian ossian -rw-rw-r--
