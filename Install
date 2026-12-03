@@ -15,6 +15,7 @@ target = Path("/")
 
 modules  = [sys.argv[1] if len(sys.argv) > 1 else socket.gethostname()]
 packages = []
+units    = []
 entries  = []
 
 for module in modules:
@@ -23,10 +24,16 @@ for module in modules:
       case '' | '#': pass
       case '@':      modules.append(line[1:])
       case '+':      packages.append(line[1:])
+      case '^':      units.append(line[1:].split())
       case _:        entries.append((repo / module / "rootfs", *line.split()))
 
 if packages:
   subprocess.run(["pacman", "-S", "--needed", *packages], check=True)
+
+for unit in units:
+  match unit:
+    case [name]:       subprocess.run(["systemctl", "enable", name], check=True)
+    case [name, user]: subprocess.run(["systemctl", "--user", "-M", f"{user}@", "enable", name], check=True)
 
 for rootfs, path, owner, group, mode in entries:
   src = rootfs / path
