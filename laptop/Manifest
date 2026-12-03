@@ -1,18 +1,15 @@
 # -*- mode: conf-space -*-
 
 @base
+@plasma
 
 +emacs-wayland
 +firefox
 +ghostty
 +intel-ucode
 +iwd
-+kscreen
 +linux-firmware-intel
-+plasma-desktop
-+plasma-login-manager
 
-^plasmalogin.service
 ^emacs.service ossian
 
 # path                               owner group mode

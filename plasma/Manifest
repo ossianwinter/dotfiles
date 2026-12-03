@@ -1,0 +1,7 @@
+# -*- mode: conf-space -*-
+
++kscreen
++plasma-desktop
++plasma-login-manager
+
+^plasmalogin.service
