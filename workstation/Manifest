@@ -1,6 +1,5 @@
 # -*- mode: conf-space -*-
 
-@amdgpu
 @base
 
 +amd-ucode
@@ -9,6 +8,7 @@
 +firefox
 +ghostty
 +kscreen
++linux-firmware-amdgpu
 +pipewire-pulse
 +plasma-desktop
 +plasma-login-manager
@@ -21,6 +21,8 @@
 etc                                                               root   root   drwxr-xr-x
 etc/hostname                                                      root   root   -rw-r--r--
 etc/localtime                                                     root   root   lrwxrwxrwx
+etc/modprobe.d                                                    root   root   drwxr-xr-x
+etc/modprobe.d/99-amdgpu-hdmi-frl.conf                            root   root   -rw-r--r--
 etc/systemd                                                       root   root   drwxr-xr-x
 etc/systemd/network                                               root   root   drwxr-xr-x
 etc/systemd/network/10-enp38s0.network                            root   root   -rw-r--r--

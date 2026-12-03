@@ -1,8 +1,0 @@
-# -*- mode: conf-space -*-
-
-+linux-firmware-amdgpu
-
-# path                                 owner group mode
-etc                                    root  root  drwxr-xr-x
-etc/modprobe.d                         root  root  drwxr-xr-x
-etc/modprobe.d/99-amdgpu-hdmi-frl.conf root  root  -rw-r--r--
