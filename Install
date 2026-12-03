@@ -44,8 +44,9 @@ for rootfs, path, owner, group, mode in entries:
 
   print(f"{dst} mode={permissions:04o} uid={uid} gid={gid}")
 
-  if mode[0] == 'd': dst.mkdir(exist_ok=True)
-  elif mode[0] == '-': shutil.copyfile(src, dst)
+  match mode[0]:
+    case 'd': dst.mkdir(exist_ok=True);    os.chmod(dst, permissions)
+    case '-': shutil.copyfile(src, dst);   os.chmod(dst, permissions)
+    case 'l': dst.unlink(missing_ok=True); dst.symlink_to(src.readlink())
 
-  os.chown(dst, uid, gid)
-  os.chmod(dst, permissions)
+  os.lchown(dst, uid, gid)
