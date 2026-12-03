@@ -8,6 +8,9 @@
 +sudo
 
 # path                                  owner  group  mode
+etc                                     root   root   drwxr-xr-x
+etc/resolv.conf                         root   root   lrwxrwxrwx
+
 home                                    root   root   drwxr-xr-x
 home/ossian                             ossian ossian drwx------
 home/ossian/.bash_profile               ossian ossian -rw-r--r--
