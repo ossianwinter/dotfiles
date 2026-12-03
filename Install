@@ -13,6 +13,10 @@ from pathlib import Path
 repo   = Path(__file__).resolve().parent
 target = Path("/")
 
+def run(*command):
+  print(*command, flush=True)
+  subprocess.run(command, check=True)
+
 modules  = [sys.argv[1] if len(sys.argv) > 1 else socket.gethostname()]
 packages = []
 units    = []
@@ -28,12 +32,12 @@ for module in modules:
       case _:        entries.append((repo / module / "rootfs", *line.split()))
 
 if packages:
-  subprocess.run(["pacman", "-S", "--needed", *packages], check=True)
+  run("pacman", "-S", "--needed", *packages)
 
 for unit in units:
   match unit:
-    case [name]:       subprocess.run(["systemctl", "enable", name], check=True)
-    case [name, user]: subprocess.run(["systemctl", "--user", "-M", f"{user}@", "enable", name], check=True)
+    case [name]:       run("systemctl", "enable", name)
+    case [name, user]: run("systemctl", "--user", "-M", f"{user}@", "enable", name)
 
 for rootfs, path, owner, group, mode in entries:
   src = rootfs / path
