@@ -1,0 +1,19 @@
+# -*- mode: conf-space -*-
+
++base
++base-devel
++git
++linux
++openssh
++sudo
+
+# path                                  owner  group  mode
+home                                    root   root   drwxr-xr-x
+home/ossian                             ossian ossian drwx------
+home/ossian/.bash_profile               ossian ossian -rw-r--r--
+home/ossian/.bashrc                     ossian ossian -rw-r--r--
+home/ossian/.config                     ossian ossian drwxr-xr-x
+home/ossian/.config/emacs               ossian ossian drwxr-xr-x
+home/ossian/.config/emacs/early-init.el ossian ossian -rw-r--r--
+home/ossian/.config/emacs/init.el       ossian ossian -rw-r--r--
+home/ossian/.gitconfig                  ossian ossian -rw-r--r--

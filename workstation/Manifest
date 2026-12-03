@@ -1,22 +1,28 @@
 # -*- mode: conf-space -*-
 
+@amdgpu
+@base
+
++amd-ucode
++discord
++emacs-wayland
++firefox
++ghostty
++kscreen
++pipewire-pulse
++plasma-desktop
++plasma-login-manager
++wireplumber
+
 # path                                                            owner  group  mode
 etc                                                               root   root   drwxr-xr-x
-etc/modprobe.d                                                    root   root   drwxr-xr-x
-etc/modprobe.d/99-amdgpu-hdmi-frl.conf                            root   root   -rw-r--r--
 etc/systemd                                                       root   root   drwxr-xr-x
 etc/systemd/network                                               root   root   drwxr-xr-x
 etc/systemd/network/10-enp38s0.network                            root   root   -rw-r--r--
 
 home                                                              root   root   drwxr-xr-x
 home/ossian                                                       ossian ossian drwx------
-home/ossian/.bash_profile                                         ossian ossian -rw-r--r--
-home/ossian/.bashrc                                               ossian ossian -rw-r--r--
 home/ossian/.config                                               ossian ossian drwxr-xr-x
-home/ossian/.config/emacs                                         ossian ossian drwxr-xr-x
-home/ossian/.config/emacs/early-init.el                           ossian ossian -rw-r--r--
-home/ossian/.config/emacs/init.el                                 ossian ossian -rw-r--r--
 home/ossian/.config/wireplumber                                   ossian ossian drwxr-xr-x
 home/ossian/.config/wireplumber/wireplumber.conf.d                ossian ossian drwxr-xr-x
 home/ossian/.config/wireplumber/wireplumber.conf.d/99-master.conf ossian ossian -rw-r--r--
-home/ossian/.gitconfig                                            ossian ossian -rw-r--r--

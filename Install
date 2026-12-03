@@ -4,6 +4,8 @@ import grp
 import os
 import pwd
 import shutil
+import socket
+import subprocess
 import sys
 
 from pathlib import Path
@@ -11,14 +13,23 @@ from pathlib import Path
 repo   = Path(__file__).resolve().parent
 target = Path("/")
 
-for line in (repo / "Manifest").read_text().splitlines():
-  line = line.strip()
-  if not line or line.startswith('#'):
-    continue
+modules  = [sys.argv[1] if len(sys.argv) > 1 else socket.gethostname()]
+packages = []
+entries  = []
 
-  path, owner, group, mode = line.split()
+for module in modules:
+  for line in (repo / module / "Manifest").read_text().splitlines():
+    match line[:1]:
+      case '' | '#': pass
+      case '@':      modules.append(line[1:])
+      case '+':      packages.append(line[1:])
+      case _:        entries.append((repo / module / "rootfs", *line.split()))
 
-  src = repo / "rootfs" / path
+if packages:
+  subprocess.run(["pacman", "-S", "--needed", *packages], check=True)
+
+for rootfs, path, owner, group, mode in entries:
+  src = rootfs / path
   dst = target / path
 
   permissions = 0
