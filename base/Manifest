@@ -9,6 +9,8 @@
 
 # path                                  owner  group  mode
 etc                                     root   root   drwxr-xr-x
+etc/locale.conf                         root   root   -rw-r--r--
+etc/locale.gen                          root   root   -rw-r--r--
 etc/resolv.conf                         root   root   lrwxrwxrwx
 
 home                                    root   root   drwxr-xr-x
