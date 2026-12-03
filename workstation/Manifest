@@ -14,6 +14,8 @@
 +plasma-login-manager
 +wireplumber
 
+^emacs.service ossian
+
 # path                                                            owner  group  mode
 etc                                                               root   root   drwxr-xr-x
 etc/systemd                                                       root   root   drwxr-xr-x
