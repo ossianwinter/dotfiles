@@ -1,0 +1,24 @@
+# -*- mode: conf-space -*-
+
+@base
+
++emacs-wayland
++firefox
++ghostty
++intel-ucode
++iwd
++kscreen
++linux-firmware-intel
++plasma-desktop
++plasma-login-manager
+
+^plasmalogin.service
+^emacs.service ossian
+
+# path                               owner group mode
+etc                                  root  root  drwxr-xr-x
+etc/hostname                         root  root  -rw-r--r--
+etc/localtime                        root  root  lrwxrwxrwx
+etc/systemd                          root  root  drwxr-xr-x
+etc/systemd/network                  root  root  drwxr-xr-x
+etc/systemd/network/10-wlan0.network root  root  -rw-r--r--
