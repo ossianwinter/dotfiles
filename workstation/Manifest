@@ -19,6 +19,7 @@
 
 # path                                                            owner  group  mode
 etc                                                               root   root   drwxr-xr-x
+etc/hostname                                                      root   root   -rw-r--r--
 etc/localtime                                                     root   root   lrwxrwxrwx
 etc/systemd                                                       root   root   drwxr-xr-x
 etc/systemd/network                                               root   root   drwxr-xr-x
