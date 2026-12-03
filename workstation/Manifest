@@ -14,6 +14,7 @@
 +plasma-login-manager
 +wireplumber
 
+^plasmalogin.service
 ^emacs.service ossian
 
 # path                                                            owner  group  mode
