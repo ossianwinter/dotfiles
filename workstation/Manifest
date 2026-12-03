@@ -19,6 +19,7 @@
 
 # path                                                            owner  group  mode
 etc                                                               root   root   drwxr-xr-x
+etc/localtime                                                     root   root   lrwxrwxrwx
 etc/systemd                                                       root   root   drwxr-xr-x
 etc/systemd/network                                               root   root   drwxr-xr-x
 etc/systemd/network/10-enp38s0.network                            root   root   -rw-r--r--
